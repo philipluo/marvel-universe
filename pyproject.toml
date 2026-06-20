@@ -1,0 +1,18 @@
+[project]
+name = "marvel-agent"
+version = "0.1.0"
+description = "Marvel Universe QA Agent — NL2Cypher via deepagents"
+requires-python = ">=3.11"
+dependencies = [
+    "deepagents",
+    "langchain-openai",
+    "neo4j",
+    "python-dotenv",
+]
+
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]

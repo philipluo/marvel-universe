@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "marvel_agent": "./agent.py:agent"
+  },
+  "env": ".env"
+}
