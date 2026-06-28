@@ -19,6 +19,7 @@ from marvel_agent.tools import (
     list_entities,
     think_tool,
 )
+from marvel_agent.middleware import EnforceRefineLimit
 from marvel_agent.subagents import (
     create_answer,
     create_judge,
@@ -54,6 +55,7 @@ agent = create_deep_agent(
         create_refiner(model),
         create_answer(model),
     ],
+    middleware=[EnforceRefineLimit()],
     backend=FilesystemBackend(root_dir=base_dir),
 )
 
